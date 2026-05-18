@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ayman Moussa — Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="logo">AM<span>.</span></div>
+  <ul>
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#todo">Tasks</a></li>
+  </ul>
+  <button id="themeBtn" aria-label="Toggle theme">☀️</button>
+</nav>
+
+<section id="hero">
+  <div class="hero-content reveal">
+    <p class="eyebrow">Hello, I'm</p>
+    <h1>Ayman Moussa</h1>
+    <div class="typewriter-wrap">
+      <span id="typewriter"></span><span class="cursor">|</span>
+    </div>
+    <a href="#projects" class="btn">View My Work ↓</a>
+  </div>
+  <div class="hero-blob"></div>
+</section>
+
+<section id="about">
+  <div class="section-inner reveal">
+    <span class="section-label">About Me</span>
+    <h2>Crafting digital<br/>experiences.</h2>
+    <p>I'm a front-end developer and UI designer and 3D artist based in New York. I love turning complex problems into clean, elegant interfaces. When I'm not coding, I'm sketching interfaces or exploring generative art.</p>
+    <div class="tags">
+      <span>HTML/CSS</span><span>JavaScript</span><span>UI Design</span><span>Figma</span><span>React</span>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-inner">
+    <span class="section-label reveal">Projects</span>
+    <h2 class="reveal">Selected Work</h2>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="card-icon">🌐</div>
+        <h3>NovaBlog</h3>
+        <p>A minimal markdown-powered blogging platform with dark mode, RSS feed, and lightning-fast load times.</p>
+        <div class="card-tags"><span>HTML</span><span>JS</span><span>CSS</span></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">📊</div>
+        <h3>DataViz Pro</h3>
+        <p>Interactive data visualization dashboard built with D3.js. Real-time charts, filterable tables, CSV import.</p>
+        <div class="card-tags"><span>D3.js</span><span>API</span><span>Charts</span></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">🛍️</div>
+        <h3>ShopLite</h3>
+        <p>A lightweight e-commerce storefront with cart management, product filtering, and checkout animations.</p>
+        <div class="card-tags"><span>React</span><span>Node</span><span>CSS</span></div>
+      </div>
+    </div>
+    <div class="card reveal">
+        <div class="card-icon">💻</div>
+        <h3>perfuem</h3>
+        <p>A high-quality 3D perfume model designed with realistic materials, lighting,
+    and detailed rendering. Showcasing product visualization skills for branding and ads.</p>
+        <div class="card-tags"><span>blender</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="todo">
+  <div class="section-inner reveal">
+    <span class="section-label">Productivity</span>
+    <h2>Task Manager</h2>
+    <div class="todo-box">
+      <div class="todo-input-row">
+        <input id="taskInput" type="text" placeholder="Add a new task…" maxlength="60"/>
+        <button id="addTask">Add</button>
+      </div>
+      <ul id="taskList"></ul>
+      <p id="emptyMsg">No tasks yet — add one above!</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <p class="footer-name">Alex Rivera</p>
+    <p>📧 alex@example.com &nbsp;|&nbsp; 🐙 github.com/alexr &nbsp;|&nbsp; 💼 linkedin.com/in/alexr</p>
+    <p class="copy">© 2026 — Built with ❤️ &amp; vanilla JS</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
